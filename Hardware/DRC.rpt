@@ -1,0 +1,842 @@
+** Drc report for esp32-skimmer-detector-pro.kicad_pcb **
+** Created on 2026-08-11T00:38:33 **
+** Report includes: Errors, Exclusions **
+
+** Found 213 DRC violations **
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.3702 mm, 147.9900 mm): PTH pad 29_37 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.3702 mm, 148.5560 mm): PTH pad 29_36 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.0702 mm, 147.9900 mm): PTH pad 29_35 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.0702 mm, 148.5560 mm): PTH pad 29_34 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(39.2382 mm, 149.1220 mm): PTH pad 29_33 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(39.8042 mm, 149.1220 mm): PTH pad 29_32 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.9372 mm, 149.1220 mm): PTH pad 29_30 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(41.5032 mm, 149.1220 mm): PTH pad 29_29 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.6362 mm, 149.1220 mm): PTH pad 29_27 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(43.2022 mm, 149.1220 mm): PTH pad 29_26 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.3702 mm, 149.6890 mm): PTH pad 29_25 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.3702 mm, 150.2550 mm): PTH pad 29_24 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.0702 mm, 149.6890 mm): PTH pad 29_23 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.0702 mm, 150.2550 mm): PTH pad 29_22 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(39.2382 mm, 150.8220 mm): PTH pad 29_21 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(39.8042 mm, 150.8220 mm): PTH pad 29_20 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.9372 mm, 150.8220 mm): PTH pad 29_18 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(41.5032 mm, 150.8220 mm): PTH pad 29_17 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.6362 mm, 150.8220 mm): PTH pad 29_15 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(43.2022 mm, 150.8220 mm): PTH pad 29_14 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.3702 mm, 151.3880 mm): PTH pad 29_13 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(40.3702 mm, 151.9540 mm): PTH pad 29_12 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.0702 mm, 151.3880 mm): PTH pad 29_11 [<no net>] of U10
+[annular_width]: Annular width (board setup constraints min annular width 0.1000 mm; actual 0.0250 mm)
+    Rule: board setup constraints; error
+    @(42.0702 mm, 151.9540 mm): PTH pad 29_10 [<no net>] of U10
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1600 mm)
+    Local override; error
+    @(98.8250 mm, 144.0400 mm): Track [+3V3] on F.Cu, length 0.8150 mm
+    @(99.4250 mm, 144.1400 mm): Pad 9 [U6_9] of U11 on F.Cu
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 147.9900 mm): PTH pad 29_37 [<no net>] of U10
+    @(40.3702 mm, 148.5560 mm): PTH pad 29_36 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 147.9900 mm): PTH pad 29_37 [<no net>] of U10
+    @(40.3702 mm, 148.5560 mm): PTH pad 29_36 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 147.9900 mm): PTH pad 29_35 [<no net>] of U10
+    @(42.0702 mm, 148.5560 mm): PTH pad 29_34 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 147.9900 mm): PTH pad 29_35 [<no net>] of U10
+    @(42.0702 mm, 148.5560 mm): PTH pad 29_34 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(39.8042 mm, 149.1220 mm): PTH pad 29_32 [<no net>] of U10
+    @(39.2382 mm, 149.1220 mm): PTH pad 29_33 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board setup constraints hole clearance 0.2500 mm; actual 0.1847 mm)
+    Rule: board setup constraints hole; error
+    @(92.7500 mm, 154.8700 mm): Pad A1 [GND] of J2 on F.Cu
+    @(93.0600 mm, 156.0100 mm): NPTH pad of J2
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(39.8042 mm, 149.1220 mm): PTH pad 29_32 [<no net>] of U10
+    @(39.2382 mm, 149.1220 mm): PTH pad 29_33 [<no net>] of U10
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1350 mm)
+    Local override; error
+    @(98.2250 mm, 144.1400 mm): Pad 1 [U1_GPIO14-U6_1] of U11 on F.Cu
+    @(98.8250 mm, 144.0400 mm): Pad 10 [+3V3] of U11 on F.Cu
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(39.8042 mm, 149.1220 mm): PTH pad 29_32 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(40.3702 mm, 148.5560 mm): PTH pad 29_36 [<no net>] of U10
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1350 mm)
+    Local override; error
+    @(98.2250 mm, 145.6400 mm): Pad 4 [CH340_D−] of U11 on F.Cu
+    @(98.8250 mm, 145.7400 mm): Pad 5 [GND] of U11 on F.Cu
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(40.9372 mm, 149.1220 mm): PTH pad 29_30 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(40.3702 mm, 149.6890 mm): PTH pad 29_25 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(40.3702 mm, 148.5560 mm): PTH pad 29_36 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(39.8042 mm, 149.1220 mm): PTH pad 29_32 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(40.9372 mm, 149.1220 mm): PTH pad 29_30 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(40.3702 mm, 149.6890 mm): PTH pad 29_25 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(41.5032 mm, 149.1220 mm): PTH pad 29_29 [<no net>] of U10
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(41.5032 mm, 149.1220 mm): PTH pad 29_29 [<no net>] of U10
+    @(40.9372 mm, 149.1220 mm): PTH pad 29_30 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(41.5032 mm, 149.1220 mm): PTH pad 29_29 [<no net>] of U10
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.1350 mm)
+    Local override; error
+    @(98.8250 mm, 144.0400 mm): Pad 10 [+3V3] of U11 on F.Cu
+    @(99.4250 mm, 144.1400 mm): Pad 9 [U6_9] of U11 on F.Cu
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(41.5032 mm, 149.1220 mm): PTH pad 29_29 [<no net>] of U10
+    @(40.9372 mm, 149.1220 mm): PTH pad 29_30 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+    @(42.0702 mm, 148.5560 mm): PTH pad 29_34 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+    @(42.0702 mm, 148.5560 mm): PTH pad 29_34 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.6362 mm, 149.1220 mm): PTH pad 29_27 [<no net>] of U10
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.6362 mm, 149.1220 mm): PTH pad 29_27 [<no net>] of U10
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(43.2022 mm, 149.1220 mm): PTH pad 29_26 [<no net>] of U10
+    @(42.6362 mm, 149.1220 mm): PTH pad 29_27 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(43.2022 mm, 149.1220 mm): PTH pad 29_26 [<no net>] of U10
+    @(42.6362 mm, 149.1220 mm): PTH pad 29_27 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 150.2550 mm): PTH pad 29_24 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 150.2550 mm): PTH pad 29_24 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 150.2550 mm): PTH pad 29_24 [<no net>] of U10
+    @(40.3702 mm, 149.6890 mm): PTH pad 29_25 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 150.2550 mm): PTH pad 29_24 [<no net>] of U10
+    @(40.3702 mm, 149.6890 mm): PTH pad 29_25 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(42.0702 mm, 149.6890 mm): PTH pad 29_23 [<no net>] of U10
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(42.0702 mm, 149.6890 mm): PTH pad 29_23 [<no net>] of U10
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 150.2550 mm): PTH pad 29_22 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 150.2550 mm): PTH pad 29_22 [<no net>] of U10
+    @(42.0702 mm, 149.6890 mm): PTH pad 29_23 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(42.0702 mm, 150.2550 mm): PTH pad 29_22 [<no net>] of U10
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 150.2550 mm): PTH pad 29_22 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 150.2550 mm): PTH pad 29_22 [<no net>] of U10
+    @(42.0702 mm, 149.6890 mm): PTH pad 29_23 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(42.0702 mm, 150.2550 mm): PTH pad 29_22 [<no net>] of U10
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(39.8042 mm, 150.8220 mm): PTH pad 29_20 [<no net>] of U10
+    @(39.2382 mm, 150.8220 mm): PTH pad 29_21 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(39.8042 mm, 150.8220 mm): PTH pad 29_20 [<no net>] of U10
+    @(39.2382 mm, 150.8220 mm): PTH pad 29_21 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+    @(40.3702 mm, 151.3880 mm): PTH pad 29_13 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+    @(40.3702 mm, 150.2550 mm): PTH pad 29_24 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+    @(39.8042 mm, 150.8220 mm): PTH pad 29_20 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+    @(40.9372 mm, 150.8220 mm): PTH pad 29_18 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+    @(39.8042 mm, 150.8220 mm): PTH pad 29_20 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+    @(40.9372 mm, 150.8220 mm): PTH pad 29_18 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+    @(40.3702 mm, 151.3880 mm): PTH pad 29_13 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+    @(40.3702 mm, 150.2550 mm): PTH pad 29_24 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(41.5032 mm, 150.8220 mm): PTH pad 29_17 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(41.5032 mm, 150.8220 mm): PTH pad 29_17 [<no net>] of U10
+    @(40.9372 mm, 150.8220 mm): PTH pad 29_18 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(41.5032 mm, 150.8220 mm): PTH pad 29_17 [<no net>] of U10
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+    @(41.5032 mm, 150.8220 mm): PTH pad 29_17 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(41.5032 mm, 150.8220 mm): PTH pad 29_17 [<no net>] of U10
+    @(40.9372 mm, 150.8220 mm): PTH pad 29_18 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2420 mm)
+    Local override; error
+    @(41.5032 mm, 150.8220 mm): PTH pad 29_17 [<no net>] of U10
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.6362 mm, 150.8220 mm): PTH pad 29_15 [<no net>] of U10
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.6362 mm, 150.8220 mm): PTH pad 29_15 [<no net>] of U10
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(43.2022 mm, 150.8220 mm): PTH pad 29_14 [<no net>] of U10
+    @(42.6362 mm, 150.8220 mm): PTH pad 29_15 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(43.2022 mm, 150.8220 mm): PTH pad 29_14 [<no net>] of U10
+    @(42.6362 mm, 150.8220 mm): PTH pad 29_15 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 151.9540 mm): PTH pad 29_12 [<no net>] of U10
+    @(40.3702 mm, 151.3880 mm): PTH pad 29_13 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 151.9540 mm): PTH pad 29_12 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(40.3702 mm, 151.9540 mm): PTH pad 29_12 [<no net>] of U10
+    @(40.3702 mm, 151.3880 mm): PTH pad 29_13 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 151.3880 mm): PTH pad 29_11 [<no net>] of U10
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 151.3880 mm): PTH pad 29_11 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 151.3880 mm): PTH pad 29_11 [<no net>] of U10
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 151.9540 mm): PTH pad 29_10 [<no net>] of U10
+    @(42.0702 mm, 151.3880 mm): PTH pad 29_11 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 151.9540 mm): PTH pad 29_10 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 151.9540 mm): PTH pad 29_10 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.2410 mm)
+    Local override; error
+    @(42.0702 mm, 151.9540 mm): PTH pad 29_10 [<no net>] of U10
+    @(42.0702 mm, 151.3880 mm): PTH pad 29_11 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+    @(39.2382 mm, 149.1220 mm): PTH pad 29_33 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+    @(39.8042 mm, 149.1220 mm): PTH pad 29_32 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 147.9900 mm): PTH pad 29_37 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 148.5560 mm): PTH pad 29_36 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 147.9900 mm): PTH pad 29_37 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 148.5560 mm): PTH pad 29_36 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 147.9900 mm): PTH pad 29_35 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 148.5560 mm): PTH pad 29_34 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+    @(40.9372 mm, 149.1220 mm): PTH pad 29_30 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+    @(41.5032 mm, 149.1220 mm): PTH pad 29_29 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 147.9900 mm): PTH pad 29_35 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 148.5560 mm): PTH pad 29_34 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+    @(42.6362 mm, 149.1220 mm): PTH pad 29_27 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+    @(43.2022 mm, 149.1220 mm): PTH pad 29_26 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+    @(39.2382 mm, 149.1220 mm): PTH pad 29_33 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+    @(39.8042 mm, 149.1220 mm): PTH pad 29_32 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 149.6890 mm): PTH pad 29_25 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+    @(39.2382 mm, 150.8220 mm): PTH pad 29_21 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+    @(39.8042 mm, 150.8220 mm): PTH pad 29_20 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(40.9372 mm, 149.1220 mm): PTH pad 29_30 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(41.5032 mm, 149.1220 mm): PTH pad 29_29 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 149.6890 mm): PTH pad 29_25 [<no net>] of U10
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0250 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 149.6890 mm): PTH pad 29_23 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(40.9372 mm, 150.8220 mm): PTH pad 29_18 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+[clearance]: Clearance violation ( clearance 0.2000 mm; actual 0.0250 mm)
+    Local override; error
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 149.6890 mm): PTH pad 29_23 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+    @(42.6362 mm, 150.8220 mm): PTH pad 29_15 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+    @(43.2022 mm, 150.8220 mm): PTH pad 29_14 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+    @(42.6362 mm, 149.1220 mm): PTH pad 29_27 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+    @(43.2022 mm, 149.1220 mm): PTH pad 29_26 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 151.6720 mm): Pad 29_3 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 151.3880 mm): PTH pad 29_13 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 151.6720 mm): Pad 29_3 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 151.9540 mm): PTH pad 29_12 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 151.6720 mm): Pad 29_3 [<no net>] of U10 on F.Cu
+    @(39.2382 mm, 150.8220 mm): PTH pad 29_21 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(39.5202 mm, 151.6720 mm): Pad 29_3 [<no net>] of U10 on F.Cu
+    @(39.8042 mm, 150.8220 mm): PTH pad 29_20 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(39.5202 mm, 151.6720 mm): Pad 29_3 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 150.8220 mm): PTH pad 29_19 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+    @(40.3702 mm, 151.3880 mm): PTH pad 29_13 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+    @(40.9372 mm, 150.8220 mm): PTH pad 29_18 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.1328 mm)
+    Local override; error
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+    @(42.6362 mm, 150.8220 mm): PTH pad 29_15 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+    @(43.2022 mm, 150.8220 mm): PTH pad 29_14 [<no net>] of U10
+[hole_clearance]: Hole clearance violation (board minimum hole clearance 0.2500 mm; actual 0.0500 mm)
+    Local override; error
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+    @(42.0702 mm, 151.3880 mm): PTH pad 29_11 [<no net>] of U10
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.9372 mm, 150.8220 mm): PTH pad 29_18 [<no net>] of U10
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.9372 mm, 150.8220 mm): PTH pad 29_18 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(41.5032 mm, 150.8220 mm): PTH pad 29_17 [<no net>] of U10
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(41.5032 mm, 150.8220 mm): PTH pad 29_17 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 150.8220 mm): PTH pad 29_16 [<no net>] of U10
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.6362 mm, 150.8220 mm): PTH pad 29_15 [<no net>] of U10
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.6362 mm, 150.8220 mm): PTH pad 29_15 [<no net>] of U10
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(43.2022 mm, 150.8220 mm): PTH pad 29_14 [<no net>] of U10
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(43.2022 mm, 150.8220 mm): PTH pad 29_14 [<no net>] of U10
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 151.3880 mm): PTH pad 29_13 [<no net>] of U10
+    @(39.5202 mm, 151.6720 mm): Pad 29_3 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 151.3880 mm): PTH pad 29_13 [<no net>] of U10
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 151.9540 mm): PTH pad 29_12 [<no net>] of U10
+    @(39.5202 mm, 151.6720 mm): Pad 29_3 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 151.9540 mm): PTH pad 29_12 [<no net>] of U10
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 151.3880 mm): PTH pad 29_11 [<no net>] of U10
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 147.9900 mm): PTH pad 29_37 [<no net>] of U10
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 151.3880 mm): PTH pad 29_11 [<no net>] of U10
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 147.9900 mm): PTH pad 29_37 [<no net>] of U10
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 151.9540 mm): PTH pad 29_10 [<no net>] of U10
+    @(41.2202 mm, 151.6720 mm): Pad 29_2 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 148.5560 mm): PTH pad 29_36 [<no net>] of U10
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 151.9540 mm): PTH pad 29_10 [<no net>] of U10
+    @(42.9202 mm, 151.6720 mm): Pad 29_1 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 148.5560 mm): PTH pad 29_36 [<no net>] of U10
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 147.9900 mm): PTH pad 29_35 [<no net>] of U10
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 147.9900 mm): PTH pad 29_35 [<no net>] of U10
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 148.5560 mm): PTH pad 29_34 [<no net>] of U10
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 148.5560 mm): PTH pad 29_34 [<no net>] of U10
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(39.2382 mm, 149.1220 mm): PTH pad 29_33 [<no net>] of U10
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(39.2382 mm, 149.1220 mm): PTH pad 29_33 [<no net>] of U10
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(39.8042 mm, 149.1220 mm): PTH pad 29_32 [<no net>] of U10
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(39.8042 mm, 149.1220 mm): PTH pad 29_32 [<no net>] of U10
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(39.5202 mm, 148.2720 mm): Pad 29_9 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 149.1220 mm): PTH pad 29_31 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.9372 mm, 149.1220 mm): PTH pad 29_30 [<no net>] of U10
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.9372 mm, 149.1220 mm): PTH pad 29_30 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(41.5032 mm, 149.1220 mm): PTH pad 29_29 [<no net>] of U10
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(41.5032 mm, 149.1220 mm): PTH pad 29_29 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+    @(41.2202 mm, 148.2720 mm): Pad 29_8 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 149.1220 mm): PTH pad 29_28 [<no net>] of U10
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.6362 mm, 149.1220 mm): PTH pad 29_27 [<no net>] of U10
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.6362 mm, 149.1220 mm): PTH pad 29_27 [<no net>] of U10
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(43.2022 mm, 149.1220 mm): PTH pad 29_26 [<no net>] of U10
+    @(42.9202 mm, 148.2720 mm): Pad 29_7 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(43.2022 mm, 149.1220 mm): PTH pad 29_26 [<no net>] of U10
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 149.6890 mm): PTH pad 29_25 [<no net>] of U10
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 149.6890 mm): PTH pad 29_25 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 150.2550 mm): PTH pad 29_24 [<no net>] of U10
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(40.3702 mm, 150.2550 mm): PTH pad 29_24 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 149.6890 mm): PTH pad 29_23 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 149.6890 mm): PTH pad 29_23 [<no net>] of U10
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 150.2550 mm): PTH pad 29_22 [<no net>] of U10
+    @(41.2202 mm, 149.9720 mm): Pad 29_5 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(42.0702 mm, 150.2550 mm): PTH pad 29_22 [<no net>] of U10
+    @(42.9202 mm, 149.9720 mm): Pad 29_4 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(39.2382 mm, 150.8220 mm): PTH pad 29_21 [<no net>] of U10
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(39.2382 mm, 150.8220 mm): PTH pad 29_21 [<no net>] of U10
+    @(39.5202 mm, 151.6720 mm): Pad 29_3 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(39.8042 mm, 150.8220 mm): PTH pad 29_20 [<no net>] of U10
+    @(39.5202 mm, 149.9720 mm): Pad 29_6 [<no net>] of U10 on F.Cu
+[solder_mask_bridge]: Front solder mask aperture bridges items with different nets
+    Rule: board setup solder mask min width; error
+    @(39.8042 mm, 150.8220 mm): PTH pad 29_20 [<no net>] of U10
+    @(39.5202 mm, 151.6720 mm): Pad 29_3 [<no net>] of U10 on F.Cu
+
+** Found 0 unconnected pads **
+
+** Found 0 Footprint errors **
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **
